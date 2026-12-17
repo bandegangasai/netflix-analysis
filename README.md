@@ -1,45 +1,23 @@
-# Netflix Data Analysis Full Stack Project
+# Netflix Data Analysis
 
-## 🚀 Overview
-This is a full-stack project that analyzes Netflix data using a Spring Boot backend and a modern frontend.
+> Explore trends, genres and ratings in Netflix movies and TV shows.
 
-## 🛠 Tech Stack
-- Backend: Spring Boot (Java)
-- Frontend: React / Vite
-- Database: H2 Database
-- Tools: Maven, Git, GitHub
-
-## 📊 Features
-- Upload Netflix dataset
-- Process and analyze data
-- Display insights and statistics
-- REST API integration
-
-## ▶️ How to Run
-
-### Backend
-```bash
-mvn spring-boot:run
 ## Features
-- Fetch Netflix dataset
-- REST APIs for filtering/search
-- Data analysis insights
+- Fetch Netflix title data through a REST API
+- Filter and search titles
+- View analysis insights
+
+## Tech Stack
+- Frontend: React, Vite
+- Backend: Java, Spring Boot
+- Database: H2
+
+## Project Status
+The backend and frontend source code is not in this repository yet. Setup steps will be added with it.
 
 ## API Endpoints
-- GET /netflix
-- GET /netflix/{id}
-
-## Screenshots
-(Add images here)
-
-## Future Improvements
-- Add authentication
-- Deploy frontend
-
-## Live Demo
-(Will be added after deployment)
+- `GET /netflix`
+- `GET /netflix/{id}`
 
 ## Author
-Bande Gangasai
-
-
+**Bande Gangasai** - [GitHub](https://github.com/bandegangasai)
